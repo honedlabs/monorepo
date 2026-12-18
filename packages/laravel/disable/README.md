@@ -9,17 +9,18 @@
 
 <p>
     <a href="https://github.com/honedlabs/disable/actions"><img src="https://github.com/honedlabs/disable/actions/workflows/tests.yml/badge.svg" alt="Build Status"></a>
+    <a href="https://github.com/honedlabs/disable/actions"><img src="https://raw.githubusercontent.com/honedlabs/disable/main/badge-coverage.svg" alt="Code Coverage"></a>
     <a href="https://packagist.org/packages/honed/disable"><img src="https://img.shields.io/packagist/dt/honed/disable" alt="Total Downloads"></a>
     <a href="https://packagist.org/packages/honed/disable"><img src="https://img.shields.io/packagist/v/honed/disable" alt="Latest Stable Version"></a>
 </p>
 
-**Disable** Provide disable functionality to your Laravel models..
+**Disable** Provide disable functionality to your Laravel models.
 
 ## Installation
 
-> **Requires [PHP 8.2+](https://php.net/releases/)**
+> **Requires [PHP 8.3+](https://php.net/releases/)**
 
-> **Requires [Laravel 11+](https://laravel.com/docs/releases).**
+> **Requires [Laravel 12+](https://laravel.com/docs/releases).**
 
 Get started with the package by requiring it in your PHP project using [Composer](https://getcomposer.org/).
 
