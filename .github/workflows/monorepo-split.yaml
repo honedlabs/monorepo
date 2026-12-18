@@ -24,9 +24,9 @@ jobs:
           # - core
           # - crumb
           # - data
-          # - disable
+          - disable
           # - flash
-          # - form
+          - form
           # - honed
           # - infolist
           # - lang
@@ -42,7 +42,7 @@ jobs:
           # - registry
           # - scaffold
           # - stats
-          - table
+          # - table
           # - upload
           # - widget
     steps:
