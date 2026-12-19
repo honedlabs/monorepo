@@ -12,10 +12,10 @@ final class Disable
     /**
      * Apply the disable scope to the builder.
      *
-     * @template TModel of \Illuminate\Database\Eloquent\Model&\Honed\Disable\Contracts\Disableable
+     * @template T of \Illuminate\Database\Eloquent\Model&\Honed\Disable\Contracts\Disableable
      *
-     * @param  Builder<covariant TModel>  $builder
-     * @param  TModel  $model
+     * @param  Builder<covariant T>  $builder
+     * @param  T  $model
      */
     public static function builder(Builder $builder, Model $model, bool $value): void
     {
