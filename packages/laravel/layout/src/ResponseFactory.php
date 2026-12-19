@@ -55,4 +55,19 @@ class ResponseFactory extends InertiaResponseFactory
             $this->urlResolver,
         );
     }
+
+    /**
+     * Transform the component name using the configured callback.
+     *
+     * @param  mixed  $component
+     * @return mixed
+     */
+    protected function transformComponent($component)
+    {
+        if (! $this->componentTransformer) {
+            return $component;
+        }
+
+        return ($this->componentTransformer)($component) ?? $component;
+    }
 }
