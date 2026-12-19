@@ -15,10 +15,10 @@ class Enabled implements Scope
     /**
      * Apply the scope to a given Eloquent query builder.
      *
-     * @template TModel of \Illuminate\Database\Eloquent\Model
+     * @template T of \Illuminate\Database\Eloquent\Model
      *
-     * @param  Builder<TModel>  $builder
-     * @param  TModel&Disableable  $model
+     * @param  Builder<T>  $builder
+     * @param  T&Disableable  $model
      */
     public function apply(Builder $builder, Model $model): void
     {

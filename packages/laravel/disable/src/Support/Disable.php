@@ -19,14 +19,18 @@ final class Disable
     {
         $query = $builder->getQuery();
 
+        $disabled = $model->getDisabledColumn();
+        $disabledAt = $model->getDisabledAtColumn();
+        $disabledBy = $model->getDisabledByColumn();
+
         match (true) {
-            self::boolean() && $column = $model->getDisabledColumn() => $query->where($builder->qualifyColumn($column), $value),
-            self::timestamp() && $column = $model->getDisabledAtColumn() => $value
-                    ? $query->whereNotNull($builder->qualifyColumn($column))
-                    : $query->whereNull($builder->qualifyColumn($column)),
-            self::user() && $column = $model->getDisabledByColumn() => $value
-                    ? $query->whereNotNull($builder->qualifyColumn($column))
-                    : $query->whereNull($builder->qualifyColumn($column)),
+            self::boolean() && $disabled => $query->where($model->qualifyColumn($disabled), $value),
+            self::timestamp() && $disabledAt => $value
+                    ? $query->whereNotNull($model->qualifyColumn($disabledAt))
+                    : $query->whereNull($model->qualifyColumn($disabledAt)),
+            self::user() && $disabledBy => $value
+                    ? $query->whereNotNull($model->qualifyColumn($disabledBy))
+                    : $query->whereNull($model->qualifyColumn($disabledBy)),
             default => null,
         };
 
