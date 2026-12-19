@@ -26,8 +26,8 @@ jobs:
           # - data
           - disable
           # - flash
-          - form
-          # - honed
+          # - form
+          - honed
           # - infolist
           # - lang
           # - layout
