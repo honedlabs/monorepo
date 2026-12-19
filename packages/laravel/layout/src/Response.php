@@ -70,7 +70,8 @@ class Response extends InertiaResponse
      */
     public function toResponse($request)
     {
-        $resolver = new PropsResolver($request, $this->component);
+        $resolver = new PropsResolver($request, $this->getLayoutedComponent());
+        
         [$resolvedProps, $resolvedMetadata] = $resolver->resolve($this->sharedProps, $this->props);
 
         $page = [
